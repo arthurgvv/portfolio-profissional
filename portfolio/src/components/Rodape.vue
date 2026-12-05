@@ -7,7 +7,7 @@
 </span>
       <div class="footer-links">
         <a href="https://github.com/arthurgvv" target="_blank" rel="noopener" class="mono">GitHub</a>
-        <a href="https://www.linkedin.com/in/arthur-goncalves-62b15232a/" target="_blank" rel="noopener" class="mono">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/arthur-gon%C3%A7alves-62b15232a/" target="_blank" rel="noopener" class="mono">LinkedIn</a>
       </div>
     </div>
   </footer>
