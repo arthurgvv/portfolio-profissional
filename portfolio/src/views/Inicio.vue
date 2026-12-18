@@ -46,14 +46,14 @@ const { lang } = useLanguage()
 
 const content = {
   pt: {
-    heroSubtitle: 'Engenharia de Software | SQL | Python | Databricks | ETL',
+    heroSubtitle: 'Engenharia de Software | SQL | Python | Databricks | ETL | Power BI',
     projectsButton: 'Ver Projetos ↓',
     languageTag: 'BR Português',
     about: 'Estudante de Engenharia de Software com foco na área de Dados, buscando desenvolver soluções para coleta, tratamento, transformação e organização de dados, tornando-os confiáveis e disponíveis para análises e tomada de decisão, com interesse em evoluir profissionalmente para Engenharia de Dados.',
     readMore: 'Ler mais →',
   },
   en: {
-    heroSubtitle: 'Software Engineering | SQL | Python | Databricks | ETL',
+    heroSubtitle: 'Software Engineering | SQL | Python | Databricks | ETL | Power BI',
     projectsButton: 'View Projects ↓',
     languageTag: 'US English',
     about: 'Software Engineering student focused on Data, seeking to develop solutions for collecting, processing, transforming and organizing data, making it reliable and available for analysis and decision-making, with interest in evolving professionally into Data Engineering.',
