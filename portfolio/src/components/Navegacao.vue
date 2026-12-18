@@ -25,7 +25,7 @@
           <a
             class="resume-download mono"
             href="/Curriculo-ArthurGoncalvesVieira.pdf"
-            download
+            download="Curriculo - Arthur Goncalves.pdf"
             :aria-label="labels[lang].resumeDownload"
             @click="menuOpen = false"
           >
