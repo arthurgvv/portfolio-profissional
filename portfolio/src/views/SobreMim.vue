@@ -193,6 +193,7 @@ const skills = [
   { name: 'SQL',                level: 82 },
   { name: 'Python',             level: 76 },
   { name: 'Databricks',         level: 80 },
+  { name: 'Power BI',           level: 70 },
 ]
 
 const readingBook = computed(() => books.find((book) => book.status === 'reading') ?? books[0])
