@@ -32,7 +32,7 @@ export const books = [
     status: 'reading',
     category: { pt: 'LEITURA 02', en: 'READING 02' },
     year: '2026',
-    progress: 48,
+    progress: 56,
     note: {
       pt: 'Leitura atual para entender melhor data warehouse, data fabric, data lakehouse e data mesh.',
       en: 'Current reading to better understand data warehouse, data fabric, data lakehouse and data mesh.',

@@ -208,12 +208,12 @@ const activities = computed(() => [
       en: 'Studying',
     },
     title: {
-      pt: 'SQL, Python e Databricks',
-      en: 'SQL, Python and Databricks',
+      pt: 'SQL, Python, Databricks e Power BI',
+      en: 'SQL, Python, Databricks and Power BI',
     },
     description: {
-      pt: 'Modelagem de dados, consultas mais limpas e organização de informações para análise.',
-      en: 'Data modeling, cleaner queries and organizing information for analysis.',
+      pt: 'Modelagem de dados, consultas mais limpas, dashboards no Power BI e organização de informações para análise.',
+      en: 'Data modeling, cleaner queries, Power BI dashboards and organizing information for analysis.',
     },
   },
   {
@@ -246,8 +246,8 @@ const activities = computed(() => [
       en: 'Software Engineering',
     },
     description: {
-      pt: 'PUC Minas • 5º período.',
-      en: 'PUC Minas • 5th semester.',
+      pt: 'PUC Minas • 6º período.',
+      en: 'PUC Minas • 6th semester.',
     },
   },
   {
